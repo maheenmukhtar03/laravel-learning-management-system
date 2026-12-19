@@ -1,0 +1,1428 @@
+.csv-button {
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    padding: 5px 17px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.truncate-button {
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 5px 17px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin-left: 3px;
+}
+
+input[type="date"]:before {
+    content: attr(placeholder) !important;
+    color: #aaa;
+    margin-right: 0.5em;
+}
+
+input[type="date"]:focus:before,
+input[type="date"]:valid:before {
+    content: "";
+}
+
+.table-striped {
+    font-size: 13px !important;
+}
+
+.loader {
+    position: fixed;
+    background-color: rgba(255, 255, 255, 0.5);
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    background-image: url(../images/loader/loader.gif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 75px;
+}
+
+.color-boxes {
+    display: flex;
+    margin-bottom: 10px;
+    justify-content: end;
+    gap: 15px;
+}
+
+.color-box {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    border-radius: 100%;
+}
+
+.selected-color-box {
+    border: 2px solid black;
+    /* Change this to the indicator you want */
+}
+
+#calendar {
+    max-width: 100%;
+    /* margin: 40px auto; */
+}
+
+.fc .fc-daygrid-day.fc-day-today {
+    background-color: rgba(0, 123, 255, 0.15) !important;
+}
+
+/* Sticky Header */
+
+.session-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-content {
+    flex-grow: 1;
+    margin-right: 10px;
+    /* Add margin between left and right content if needed */
+}
+
+/* //////////////////////////////////session tab css ////////////////////////////////// */
+
+.container {
+    /* padding: 20px; */
+    /* background-color: #f5f5f5; */
+    /* text-align: center; */
+    position: relative;
+    /* overflow: hidden;  */
+    max-width: 9000px;
+}
+
+.session-body {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.info-box-slider {
+    display: flex;
+    overflow-x: auto;
+    /* Enable horizontal scrolling */
+    white-space: nowrap;
+    /* Prevent text wrapping to the next line */
+}
+
+/* .info-box-container {
+  display: inline-block;
+  width: 550px; 
+  margin-right: 20px; 
+} */
+
+.info-box {
+    transition: transform 0.3s ease;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.session-card {
+    transition: transform 0.3s ease;
+}
+
+.backBtn,
+.nextBtn {
+    position: absolute;
+    transform: translateY(-50%);
+    top: 50%;
+    border-radius: 25px;
+}
+
+.backBtn i,
+.nextBtn i {
+    font-size: 20px;
+}
+
+.backBtn {
+    left: 10px;
+}
+
+.nextBtn {
+    right: 10px;
+}
+
+/* .backBtn:hover,
+.nextBtn:hover {
+    background-color: #0056b3;
+} */
+
+.btn-group button {
+    margin-right: 10px;
+    height: 40px;
+}
+
+/* //////////////////////////////////event details css ////////////////////////////////// */
+/* fixation of modal backdrop */
+/* .modal-backdrop.show:not(.fade) {
+    display: none;
+} */
+.cover-photo img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.7);
+    /* Adjust the opacity here */
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.meeting-title {
+    font-size: 18px;
+    margin: 0;
+}
+
+.training-name {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.start-date {
+    font-size: 16px;
+    margin: 0;
+}
+
+.details-cover-photo {
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.low-opacity {
+    opacity: 0.9;
+    /* You can adjust the opacity value as needed (0.0 to 1.0) */
+    position: relative;
+}
+
+.meeting-info {
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+.meeting-info h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.meeting-info p {
+    font-size: 16px;
+}
+
+.meeting-icons {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.instructor-row {
+    margin-left: 17rem !important;
+}
+
+
+
+.profileicon {
+    margin-right: 10px;
+}
+
+.profile-icon {
+    margin-right: 10px;
+    /* Adjust the margin as needed to control spacing */
+}
+
+.column {
+    flex: 1;
+}
+
+.overlay-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Adjust the background color and opacity as needed */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    /* Adjust the padding as needed */
+}
+
+.back-link {
+    color: #fff;
+    /* Text color */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    /* Adjust the gap between icon and text */
+}
+
+.back-link i {
+    font-size: 24px;
+    /* Icon size */
+}
+
+.page-size {
+    margin: 20px;
+}
+
+.info-box-slider {
+    display: flex;
+    /* Use flex display to arrange info boxes horizontally */
+    overflow-x: auto;
+    /* Enable horizontal scrolling if needed */
+    white-space: nowrap;
+    /* Prevent text wrapping to the next line */
+}
+
+.info-box-container {
+    /* flex: 0 0 auto;  */
+    margin-right: 20px;
+    box-sizing: border-box;
+    display: inline-block;
+    /* width: 550px; */
+}
+
+.backBtn,
+.nextBtn {
+    position: absolute;
+    transform: translateY(-50%);
+    top: 50%;
+    border-radius: 5px !IMPORTANT;
+    padding: 2px 24px;
+    border: none;
+}
+
+.backBtn i,
+.nextBtn i {
+    font-size: 20px;
+}
+
+.backBtn {
+    left: 10px;
+}
+
+.nextBtn {
+    right: 10px;
+}
+
+/* .backBtn:hover,
+.nextBtn:hover {
+    background-color: #0056b3;
+} */
+
+.daybtn {
+    height: 40px;
+    margin-right: 10px;
+}
+
+/* Styles for the profile picture */
+.profileDiv {
+    border: 4px solid #fff;
+    /* Increase border size for better overlap effect */
+    border-radius: 50%;
+    width: 140px;
+    /* Slightly smaller size */
+    height: 140px;
+    /* Slightly smaller size */
+    overflow: hidden;
+    position: relative;
+    z-index: 2;
+    /* Ensure the profile pic is on top */
+    margin-top: -70px;
+    /* Adjust for the desired overlap */
+}
+
+/* Style the profile picture */
+#profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    /* Maintain circular shape */
+}
+
+/* Style the cover photo */
+.cover-photo {
+    position: relative;
+    overflow: hidden;
+    /* Ensure it's hidden under the profile pic */
+    border-radius: 5px;
+    /* Rounded corners for cover photo */
+}
+
+.cover-photo img {
+    width: 100%;
+    height: auto;
+}
+
+/* Style the edit icon */
+.edit-icon {
+    position: absolute;
+    top: 40%;
+    /* Adjust to center vertically */
+    left: 8%;
+    /* Adjust to center horizontally */
+    z-index: 3;
+    /* Ensure it's above the profile pic */
+}
+
+#upload-icon {
+    background: #007bff;
+    /* Change icon background color to black */
+    color: #fff;
+    padding: 5px;
+    /* Reduce padding for closer positioning */
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.info-box-icon {
+    font-size: large !important;
+}
+
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+#removeProfileImageDiv {
+    display: none;
+}
+
+#removeProfileImageDiv:hover {
+    display: block;
+}
+
+.profileDiv:hover+#removeProfileImageDiv {
+    display: block;
+}
+
+#timelineProfilePic {
+    width: 160px;
+    height: 160px;
+    border: 1px solid #666666;
+    background-color: #ffffff;
+    position: absolute;
+    margin-top: -125px;
+    margin-left: 20px;
+    z-index: 1000;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.title-bar {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    margin-top: -45px;
+    position: absolute;
+    width: 100%;
+    background-color: #3b3e41;
+    padding: 10px;
+}
+
+body .ff-gothambook,
+body .ff-gothambook *:not(.mobile-hide, .fa) {
+    font-family: "GothamBook";
+}
+
+#timelineTitle {
+    color: #ffffff;
+    font-size: 24px;
+    margin-left: 206px;
+    font-weight: bold;
+    text-rendering: optimizelegibility;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.8);
+    z-index: 999;
+    text-transform: capitalize;
+}
+
+.updateInfo {
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0px 20px;
+    margin: 5px;
+    text-align: center;
+}
+
+.timelineInfo {
+    position: absolute;
+    right: 25px;
+    top: 3px;
+    font-size: x-large;
+}
+
+.profile-image-remove {
+    background: url("../images/remove.png") no-repeat;
+    height: 32px;
+    width: 32px;
+    overflow: hidden;
+    cursor: pointer;
+    position: absolute;
+    margin-top: -120px;
+    margin-left: 148px;
+    z-index: 1000;
+}
+
+.profile-upload {
+    background: url("../images/whitecam.png") no-repeat;
+    height: 32px;
+    overflow: hidden;
+    cursor: pointer;
+    position: absolute;
+    margin-bottom: 0px;
+    margin-left: 145px;
+    z-index: 1000;
+}
+
+.profile-upload input {
+    filter: alpha(opacity=0);
+    opacity: 0;
+    margin-left: -110px;
+}
+
+.custom-file-input {
+    height: 25px;
+    cursor: pointer;
+}
+
+.dropdownImage {
+    margin-left: auto;
+    margin-right: auto;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.slider-container {
+    /* padding: 20px; */
+    background-color: #f5f5f5;
+    /* text-align: center; */
+    position: relative;
+    overflow: hidden;
+    /* max-width: 9000px; */
+}
+
+/* #####################################SAAD CSS################################################## */
+body {
+    background-color: #f6f5f3;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+button,
+span,
+div,
+small,
+strong {
+    font-family: "Poppins", sans-serif;
+}
+
+div#navbarCollapse a.nav-link:hover::after {
+    content: "";
+    width: 80%;
+    height: 3px;
+    background: #8cc63f;
+    display: block;
+    border: none;
+    margin: 15px auto;
+}
+
+div#navbarCollapse a.nav-link.dropdown-item:hover::after {
+    display: none;
+}
+
+div#navbarCollapse .dropdown-toggle::after {
+    display: none;
+}
+
+.container.container-md {
+    width: 80%;
+}
+
+.acme-green-text {
+    color: #8cc63f;
+}
+
+.acme-green-bg {
+    background-color: #8cc63f;
+}
+
+.acme-light-green-bg {
+    background-color: #badd8c;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* calendar css */
+.fc-header-toolbar button,
+.fc-header-toolbar a {
+    background: transparent !important;
+    border: none;
+    color: inherit !important;
+    opacity: 1 !important;
+    text-transform: capitalize;
+}
+
+.fc-toolbar-chunk div h2 {
+    font-size: 20px !important;
+}
+
+.fc-toolbar-chunk div {
+    align-items: center;
+    display: flex;
+}
+
+.top-menu-icons a.nav-link {
+    display: flex;
+    background: #eee;
+    padding: 0 !important;
+    line-height: 0;
+    width: 2.5rem;
+    border-radius: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 2.5rem;
+    margin: 0px 5px;
+}
+
+.top-menu-icons a.nav-link img {
+    width: 20px;
+}
+
+.fc-toolbar-chunk div h2 {
+    font-size: 20px !important;
+}
+
+div#calendar thead .fc-col-header-cell {
+    border: none;
+    background: #eee;
+}
+
+div#calendar thead tr {
+    border: none !important;
+}
+
+div#calendar thead {
+    border: none !important;
+}
+
+div#calendar table {
+    border: none;
+}
+
+/* POPOVER CSS */
+.popover {
+    width: 400px;
+}
+
+.popover-body {
+    border-top: 5px solid #8cc63f;
+    border-radius: 5px;
+    padding: 1rem !important;
+}
+
+.date-time-info {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.date-time-info img {
+    width: 25px;
+}
+
+.event-goto-btn a {
+    background: #cecfcf;
+    border-radius: 5px !important;
+    display: block;
+    padding: 5px !important;
+    margin: 15px 0;
+    font-size: 13px;
+}
+
+/* chat box css */
+.chatbox {
+    position: fixed;
+    bottom: 0;
+    right: 10px;
+    width: 280px;
+    height: 400px;
+    background-color: #fff;
+    font-family: "Lato", sans-serif;
+    -webkit-transition: all 600ms cubic-bezier(0.19, 1, 0.22, 1);
+    transition: all 600ms cubic-bezier(0.19, 1, 0.22, 1);
+    z-index: 999;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    border-radius: 25px;
+}
+
+.chatbox--tray {
+    bottom: -360px;
+}
+
+.chatbox .form-control:focus {
+    border-color: #1f2836;
+}
+
+.chatbox__title,
+.chatbox__body {
+    border-bottom: none;
+}
+
+.chatbox__title {
+    display: flex;
+    min-height: 40px;
+    background-color: #8cc63f;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    justify-content: center;
+    align-items: center;
+}
+
+.chatbox__title h6 a {
+    color: #3b3e41;
+    text-decoration: none;
+}
+
+.chatbox__title__tray span {
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+    border-bottom: 2px solid #fff;
+}
+
+.chatbox__body {
+    padding: 15px;
+    border-top: 0;
+    background-color: #dcdcdc;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+
+    -webkit-flex-grow: 1;
+    flex-grow: 1;
+}
+
+.chatbox__credentials .form-control {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+.chatbox__body {
+    overflow-y: auto;
+}
+
+.chatbox__body__message {
+    position: relative;
+}
+
+.chatbox__body__message--right {
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.chatbox__body__message--left {
+    width: 100%;
+    display: flex;
+}
+
+.chatbox__body__message p {
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #fff;
+    -webkit-box-shadow: 1px 1px rgba(100, 100, 100, 0.1);
+    box-shadow: 1px 1px rgba(100, 100, 100, 0.1);
+}
+
+.chatbox__body__message img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #fcfcfc;
+    /* position: absolute; */
+    top: 0;
+}
+
+.chatbox__body__message--left p {
+    margin-left: 15px;
+    padding-left: 30px;
+    text-align: left;
+    padding-top: 25px;
+}
+
+.chatbox__body__message--left img {
+    left: 0;
+}
+
+.chatbox__body__message--right p {
+    margin-right: 15px;
+    padding-right: 30px;
+    text-align: right;
+}
+
+.chatbox__body__message--right img {
+    right: -5px;
+}
+
+.chatbox--empty .chatbox__body {
+    display: none;
+}
+
+.chatbox_timing ul {
+    padding: 0;
+    margin: 0;
+}
+
+.chatbox_timing ul li {
+    list-style: none;
+    display: inline-block;
+    margin-left: 3px;
+    margin-right: 3px;
+}
+
+.chatbox_timing ul li a {
+    display: block;
+    color: #747474;
+}
+
+.ul_msg {
+    padding: 10px !important;
+}
+
+.chatbox__body__message--right .ul_section_full {
+    margin-right: 10px;
+    padding-left: 0px;
+    text-align: left;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    font-size: 11px;
+    background-color: #fff;
+    -webkit-box-shadow: 1px 1px rgba(100, 100, 100, 0.1);
+    box-shadow: 1px 1px rgba(100, 100, 100, 0.1);
+}
+
+.chatbox__body__message--left .ul_section_full {
+    margin-left: 10px;
+    padding-left: 0px;
+    text-align: left;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    font-size: 11px;
+    background-color: #fff;
+    -webkit-box-shadow: 1px 1px rgba(100, 100, 100, 0.1);
+    box-shadow: 1px 1px rgba(100, 100, 100, 0.1);
+}
+
+.ul_msg {
+    padding: 0;
+    margin: 0px;
+}
+
+.ul_msg li {
+    list-style: none;
+    display: block;
+}
+
+.ul_msg2 li {
+    list-style: none;
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.chatbox__body__message--right .chatbox_timing {
+    position: absolute;
+    left: 10px;
+    font-size: 12px;
+    top: 2px;
+}
+
+.chatbox__body__message--right .ul_msg2 {
+    text-align: left;
+}
+
+.chatbox__body__message--right .ul_msg2 li {
+    list-style: none;
+    display: inline-block;
+    margin-left: 15px;
+    margin-right: 0px;
+}
+
+.chat_set_height {
+    height: 40px;
+    margin-top: 1px;
+}
+
+.chatbox22 .form-control:focus {
+    border-color: #dcdcdc;
+}
+
+/* width */
+.chatbox__body::-webkit-scrollbar {
+    width: 5px;
+}
+
+/* Track */
+.chatbox__body::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+/* Handle */
+.chatbox__body::-webkit-scrollbar-thumb {
+    background: #888;
+}
+
+/* Handle on hover */
+.chatbox__body::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/*======================Chat Box Ends=====================================================*/
+/*======================Message=====================================================*/
+
+.fileinput-button input {
+    cursor: pointer;
+    direction: ltr;
+    font-size: 23px;
+    margin: 0;
+    opacity: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    transform: translate(-300px, 0px) scale(4);
+}
+
+.fileupload-buttonbar .btn {
+    margin-bottom: 5px;
+}
+
+/* new user profile page css */
+.profile-stats {
+    justify-content: center;
+    gap: 20px;
+    font-size: 18px;
+    align-items: center;
+}
+
+.stat-count {
+    font-size: 50px;
+}
+
+.profile-tabs-section .nav-tabs .nav-link {
+    margin: 10px 15px 15px 0;
+    border: none;
+    font-size: 13px;
+    padding: 5px 10px;
+}
+
+.profile-tabs-section .nav-tabs .nav-link.active {
+    background: #c4c5c6;
+    border-radius: 5px;
+}
+
+.temp-banner .cover-img {
+    background-image: url(/assets/images/profile-cover-1.jpg);
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.table.rank-table,
+.table.rank-table thead,
+.table.rank-table tbody,
+.table.rank-table tr,
+.table.rank-table th,
+.table.rank-table td {
+    border: none !important;
+    padding: 5px;
+    vertical-align: middle;
+}
+
+.table.rank-table span.crown-icon img {
+    width: 30px;
+}
+
+.table.rank-table span.badge-icon img {
+    width: 20px;
+}
+
+.table.rank-table tr td .d-flex.align-items-center {
+    gap: 10px;
+}
+
+/* form css */
+/* .form-group div {
+    width: 70%;
+} */
+
+/* .form-group small {
+    width: 30%;
+} */
+
+/* .form-group .input-field small {
+    font-size: 10px;
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+} */
+
+form.change-password-form .btn {
+    background: #c4c7ca;
+    color: #fff;
+    padding: 5px 20px;
+    font-size: 15px;
+}
+
+form.account-setting-form .submit-btn {
+    background: #c4c7ca;
+    color: #fff;
+    padding: 5px 20px;
+    font-size: 15px;
+}
+
+.chat-header-icon {
+    width: 50px;
+    height: 100%;
+    background-image: url(../../assets/images/acme-dark-curve-icon.png);
+    background-position: right;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/* admin sidebar css */
+.admin-tabs {
+    /* border-right: 1px solid #6a6c6e; */
+    height: 100%;
+}
+
+.admin-tabs .d-flex {
+    gap: 25px;
+}
+
+.admin-tabs .tab-icon {
+    width: 100%;
+    text-align: center;
+    transition: ease-in-out 0.2s;
+}
+
+.admin-tabs .tab-icon:hover {
+    background: #ecebe9;
+    border-left: 4px solid #8cc63f !important;
+}
+
+.admin-tabs .active {
+    background: #ecebe9 !important;
+    border-left: 4px solid #8cc63f !important;
+    border: none;
+}
+
+.admin-tabs .tab-icon img {
+    width: 35px;
+    height: 35px;
+}
+
+/*admin dashboard css */
+.d-stat-item {
+    gap: 12px;
+}
+
+.stat-card-short-stat .d-flex {
+    background: #f6f5f3;
+    gap: 10px;
+    padding: 5px 10px;
+}
+
+.stat-card-top-btn .btn {
+    background: #f6f5f3;
+}
+
+.stat-card .stat-card-body .stat-card-inner-header {
+    gap: 45px;
+}
+
+/* colors */
+.bg-light-gray {
+    background: #ecebe9;
+}
+
+.bg-greenish-white {
+    background: #dee8e8;
+}
+
+/* border-radius */
+.br-10 {
+    border-radius: 10px;
+}
+
+/* horizontal tabs css */
+.horizontal-tabs a.nav-link.active {
+    background: #fff !important;
+    border-top: 4px solid #8cc63f !important;
+    border: none;
+}
+
+/* session-card-css */
+.selected-participants {
+    width: calc(100vw - 175px);
+}
+
+.session-card-header {
+    background: #ececec;
+}
+
+.session-card-body {
+    padding: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.session-card-body .day-detail-box {
+    padding: 15px;
+    gap: 35px;
+    transition: transform 0.3s ease;
+    border-right: 2px solid #9c9c9b;
+}
+
+.session-card-body .day-detail-box .day-desc {
+    gap: 5px;
+}
+
+/* .session-card-body .day-detail-box .day-name {
+    display: flex;
+    gap: 12px;
+} */
+
+.session-card-body .day-detail-box .date-box h2 {
+    font-size: 50px;
+    margin: 0;
+    color: #9c9c9b;
+}
+
+.session-card-body .day-detail-box .date-box p {
+    line-height: 5px;
+    color: #9c9c9b;
+    font-size: 13px;
+}
+
+.session-card-body .day-detail-box .date-box {
+    background: #f3f2f2;
+    padding: 10px 20px;
+}
+
+.session-card-body .day-detail-box .day-name h6 {
+    color: #9c9c9b;
+    font-size: 16px;
+}
+
+.session-card-body .day-detail-box .slot-start-end-time,
+.session-card-body .day-detail-box .session-location {
+    color: #9c9c9b;
+}
+
+.session-card-body .day-detail-box .day-action-btns {
+    gap: 10px;
+}
+
+.session-card-body .day-detail-box .day-action-btns i {
+    color: #9c9c9b;
+}
+
+/* records attendance modal css */
+.attendance-form-profile-sec {
+    gap: 10px;
+}
+
+.attendance-form-profile-sec-content p {
+    line-height: 5px;
+    margin: 10px 0;
+}
+
+.attendance-form-profile-sec img {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    box-shadow: 0px 0px 3px 3px #00000014;
+    border: 1px solid;
+}
+
+
+/* 
+.adminSidebar {
+    width: max-content;
+    background-color: #000;
+} */
+
+
+/* ========================================UPLOAD DOC CSS======================================================== */
+.document-boxes {
+    position: relative;
+    cursor: pointer;
+}
+
+.document-boxes:hover .doc-icon {
+    border-radius: 5px;
+}
+
+.document-boxes .doc-content {
+    position: absolute;
+    /* display: none; */
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+}
+
+.document-boxes:hover .doc-content {
+    background: #00000087;
+    border-radius: 5px;
+    opacity: 1;
+}
+
+.document-boxes .selected-doc {
+    background: #00000087;
+    border-radius: 5px;
+    opacity: 1;
+}
+
+.document-boxes .action-btns {
+    display: flex;
+    justify-content: end;
+    gap: 5px;
+    align-self: end;
+    margin-top: -20px;
+    margin-right: -10px;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    right: 0;
+}
+
+.document-boxes .action-btns a i {
+    color: #6c757d;
+    background: #fff;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    border: 2px solid #6c757d;
+    border-radius: 100%;
+    text-align: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+.document-boxes .doc-content .selected-doc-icon {
+    color: #8cc63f;
+    opacity: 0.4;
+}
+
+.document-boxes .selected-doc .selected-doc-icon {
+    opacity: 1;
+}
+
+
+
+.upload-doc-fields {
+    position: relative;
+}
+
+.upload-doc-fields input {
+    /* position: absolute; */
+}
+
+.document-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.document-container {
+    background-color: #f5f5f5;
+}
+
+.document-container .imgicon {
+    padding: 20px;
+    border-radius: 5px;
+}
+
+
+.button-container {
+    top: 5px;
+    position: absolute;
+    right: 5px;
+    display: flex;
+    gap: 5px;
+}
+
+.button-container a i {
+    background: #fff;
+    border-radius: 100%;
+    width: 25px;
+    height: 25px;
+    border: 2px solid;
+    color: #6c757d !important;
+    margin: 5px 0;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.savedFiles {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+/* select2 css */
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+    background: #6c757d !important;
+    border: none !important;
+    color: #fff !important;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove {
+    color: #fff !important;
+}
+
+@media screen and (max-width:1024px) {
+    .sidebar-collapse .adminSidebar {
+        left: -100%;
+    }
+
+    .adminSidebar {
+        left: 0;
+        height: 100%;
+        z-index: 1050;
+        position: absolute;
+        background-color: #EFEFEF;
+        transition: left 0.5s ease;
+    }
+}
+
+@media only screen and (min-width:1025px) {
+    .adminSideBarCollapseBtn {
+        display: none;
+    }
+}
+
+@media only screen and (max-width:767px) {
+
+    /* session-card-css */
+    .selected-participants {
+        width: 100%;
+    }
+
+    .inner-wrapper.flex-fill {
+        max-width: calc(100vw - 10px);
+    }
+
+    .session-card-body .day-detail-box {
+        width: 400px;
+    }
+
+}
+
+
+.container-feedback {
+    margin-top: 20px;
+    /* Adjust the top margin as needed */
+}
+
+.table-feedback {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.th-feedback,
+.td-feedback {
+    border: 1px solid #dddddd;
+    text-align: left;
+    padding: 8px;
+}
+
+.th-feedback {
+    background-color: #f2f2f2;
+}
+
+.submit-button-feedback {
+    float: right;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit-button-feedback:hover {
+    background-color: #45a049;
+}
+
+.question-cell {
+    width: 100%; /* Adjust the width as needed */
+}
+
+.add-question {
+    border-collapse: collapse;
+    width: 100%;
+    padding: 8px;
+}
